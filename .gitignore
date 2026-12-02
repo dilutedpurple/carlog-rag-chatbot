@@ -1,0 +1,5 @@
+service-url.txt
+test-result.json
+.env
+*.pem
+__pycache__/
